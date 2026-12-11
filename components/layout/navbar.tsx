@@ -24,14 +24,14 @@ export default function Navbar() {
                         </Link>
 
                         <div className="flex items-center gap-3">
-                            <a href="https://santrikoding.com/ebook" target="_blank" className="group inline-flex items-center gap-2">
+                            <a href="/" target="_blank" className="group inline-flex items-center gap-2">
                                 <span className="text-sm tracking-wide text-zinc-900 hover:border-b-2 hover:border-zinc-300">
                                     eBooks
                                     <ExternalLink className="ml-1 mb-2 inline-block h-4 w-4 text-zinc-900" />
                                 </span>
                             </a>
 
-                            <a href="https://santrikoding.com/tutorial-set" target="_blank" className="group inline-flex items-center gap-2">
+                            <a href="/" target="_blank" className="group inline-flex items-center gap-2">
                                 <span className="text-sm tracking-wide text-zinc-900 hover:border-b-2 hover:border-zinc-300">
                                     Tutorial Set
                                     <ExternalLink className="ml-1 mb-2 inline-block h-4 w-4 text-zinc-900" />
@@ -42,7 +42,7 @@ export default function Navbar() {
 
                     <div className="flex items-center gap-2">
                         <a
-                            href="https://santrikoding.com"
+                            href="/"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="rounded-full bg-zinc-900 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-zinc-800 focus:outline-none focus:ring-2 focus:ring-zinc-900/20"
